@@ -2469,6 +2469,29 @@
       "fonte": "DOAJ",
       "obs": "Revista de acesso aberto (DOAJ). Sem taxa de publicacao (sem APC).",
       "link": "https://ejournals.eu/en/journal/studia-archiwalne"
+    },
+    {
+      "id": "rss-acto-de-entrega-del-i-premio-tfg-y-tfm-en-humanidades-digita",
+      "nome": "Acto de entrega del I Premio TFG y TFM en Humanidades Digitales HDH–UNIR",
+      "inst": "HDH – Humanidades Digitales Hispánicas",
+      "tipo": "Congresso",
+      "areas": [
+        "humanidades digitais"
+      ],
+      "mod": "varia",
+      "modLabel": "Verificar modalidade",
+      "local": "",
+      "idioma": "PT",
+      "evento": "",
+      "prazo": "Submissao ate 2026-11-30",
+      "prazoSort": "2026-11-30",
+      "status": "open",
+      "recorrente": false,
+      "novo": true,
+      "addedOn": "2026-11-28",
+      "fonte": "RSS",
+      "obs": "Descoberto via RSS - confira a chamada oficial.",
+      "link": "https://humanidadesdigitaleshispanicas.es/acto-de-entrega-del-i-premio-tfg-y-tfm-en-humanidades-digitales-hdh-unir/"
     }
   ]
 }
