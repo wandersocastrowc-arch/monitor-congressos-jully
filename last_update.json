@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-30T23:01",
+  "timestamp": "2026-12-02T07:26",
   "total": 107,
   "novos": 0,
-  "encerrados_neste_run": 0,
+  "encerrados_neste_run": 1,
   "por_status": {
-    "closed": 12,
+    "closed": 13,
     "monitor": 50,
     "always": 42,
-    "open": 3
+    "open": 2
   }
 }
